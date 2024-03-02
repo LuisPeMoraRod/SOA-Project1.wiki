@@ -1,0 +1,33 @@
+## Decisiones de Implementación 
+
+Lenguaje de Programación: El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es JavaScript. Esto apoyado del motor Node.JS para realizar la construcción y ejecución de la aplicación. 
+
+Frameworks/Toolkits: Se utilizará el framework de Express para construir el API que conecte con la aplicación y sirva datos de forma consistente. 
+
+Tecnología: Se mantendrá el código fuente bajo control de versiones mediante git. Además, se utilizarán Docker Containers para localizar la ejecución del API con el fin de permitir la estandarización para todo usuario que desee hostear la app. Se utilizará Node.js como entorno en tiempo de ejecución que permite ejecutar código JavaScript fuera de un navegador web. 
+
+ULR request: Se tomó la decisión de utilizar una subcarpeta y un recurso para permitir la escalabilidad de la API. 
+
+![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
+
+Estándares de Programación: Se acordó utilizar la convención de camelCase para el nombramiento de variables, métodos y funciones. 
+
+Layout del Código: Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
+
+* Constants: En este directorio se mantienen archivos .js con valores constantes para la utilización en el resto del código fuente. 
+
+* Controllers: Dentro de este directorio se encuentra la lógica de negocios para los request del API, por medio del cual hará las consultas necesarias a respuestas predeterminadas, inteligencia artificial o servicios externos. 
+
+* Errors: Dentro de este directorio encuentra la lógica de manejo de errores utilizada por el router, esto con el fin de atrapar los errores genéricos como 400 Bad Request antes de que lo manejen los controllers. 
+
+* Helpers: En este directorio se encuentra lógica utilizada por todos los controllers, por ejemplo la escritura del response se encuentra en helpers.  
+
+* Models: En el directorio de modelos se podrán encontrar datos en un archivo .json que hacen la referencia al maridaje entre diferentes alimentos. Este archivo será consultado por un controlador para así retornar las recomendaciones predefinidas. 
+
+* Routers: En este directorio se podrá encontrar la lógica de enrutamiento entre los requests del usuario y el camino correcto para encontrar la respuesta deseada. Esta lógica escogerá el controlador, dependiendo de un parámetro insertado por el usuario, que deberá manejar el request para así retornar una respuesta idónea. 
+
+## OPENAPI
+**INSERTAR LINK A OPENAPI**
+## Decisiones de Infraestructura 
+
+Actualmente, empleamos la infraestructura proporcionada por el servicio de Azure para la gestión de contenedores. La imagen correspondiente ha sido cargada en el Azure Container Registry, desde donde se extrae para implementar el contenedor en el entorno de Azure. Es importante señalar que no utilizamos ningún administrador de proxy u herramienta similar; simplemente ejecutamos el servidor Express dentro del contenedor. 
