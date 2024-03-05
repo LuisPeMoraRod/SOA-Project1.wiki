@@ -13,7 +13,7 @@ El lenguaje de programación utilizado para el desarrollo del backend para la ap
 Se mantendrá el código fuente bajo control de versiones mediante **git**. Además, se utilizará **Docker** para manejar un container donde se alojará la aplicación, con el fin de permitir una mayor portabilidad y facilitar el proceso de hosteo del API en alguna plataforma Cloud o ambiente local. Se utilizará **Node.js** como entorno de ejecución que permite ejecutar código **JavaScript** en un ambiente de servidor. 
 
 ### URL request: 
-Se tomó la decisión de utilizar una subcarpeta `/recommendation` y un recurso en todos los url para permitir la escalabilidad de la API. 
+Se tomó la decisión de utilizar una subcarpeta `/recommendation` y un recurso en todos los url para permitir la escalabilidad de la API, ya que en el futuro se plantea la posibilidad de expandir el alcance del servicio, y no solo generar recomendaciones de maridaje, sino también aspectos como recetas de comidas. 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
