@@ -1,18 +1,24 @@
 ## Decisiones de Implementación 
 
-Lenguaje de Programación: El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es JavaScript. Esto apoyado del motor Node.JS para realizar la construcción y ejecución de la aplicación. 
+### Lenguaje de Programación: 
+El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es **JavaScript**. Esto apoyado del motor **Node.JS** para realizar la construcción y ejecución de la aplicación. 
 
-Frameworks/Toolkits: Se utilizará el framework de Express para construir el API que conecte con la aplicación y sirva datos de forma consistente. 
+### Frameworks/Toolkits: 
+Se utilizará el framework de **Express** para construir el API que conecte con la aplicación y sirva datos de forma consistente. Además, se plantes usar **Morgan** para generar *logs* de las solicitudes recibidas por el API.
 
-Tecnología: Se mantendrá el código fuente bajo control de versiones mediante git. Además, se utilizarán Docker Containers para localizar la ejecución del API con el fin de permitir la estandarización para todo usuario que desee hostear la app. Se utilizará Node.js como entorno en tiempo de ejecución que permite ejecutar código JavaScript fuera de un navegador web. 
+### Tecnología: 
+Se mantendrá el código fuente bajo control de versiones mediante **git**. Además, se utilizará **Docker** para manejar un container donde se alojará la aplicación, con el fin de permitir una mayor portabilidad y facilitar el proceso de hosteo del API en alguna plataforma Cloud o ambiente local. Se utilizará **Node.js** como entorno de ejecución que permite ejecutar código **JavaScript** en un ambiente de servidor. 
 
-ULR request: Se tomó la decisión de utilizar una subcarpeta /recommendation y un recurso en todos los url para permitir la escalabilidad de la API. 
+### URL request: 
+Se tomó la decisión de utilizar una subcarpeta /recommendation y un recurso en todos los url para permitir la escalabilidad de la API. 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
-Estándares de Programación: Se acordó utilizar la convención de camelCase para el nombramiento de variables, métodos y funciones. Para el desarrollo del sistema, se insta a utilizar buenas prácticas de programación que vayan acorde a los principios SOLID, así como patrones de diseño y soluciones estandarizadas en la industria que ya hayan sido ampliamente probadas.
+### Estándares de Programación: 
+Se acordó utilizar la convención de **camelCase** para el nombramiento de variables, métodos y funciones. Para el desarrollo del sistema, se insta a utilizar buenas prácticas de programación que vayan acorde a los principios SOLID, así como patrones de diseño y soluciones estandarizadas en la industria que ya hayan sido ampliamente probadas.
 
-Layout del Código: Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
+### Layout del Código: 
+Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
 
 * Constants: En este directorio se mantienen archivos .js con valores constantes para la utilización en el resto del código fuente. 
 
