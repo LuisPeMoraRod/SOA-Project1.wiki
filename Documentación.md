@@ -1,16 +1,19 @@
 ## Decisiones de Implementación 
 
 ### Lenguaje de Programación: 
-El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es **JavaScript**. Esto apoyado del motor **Node.JS** para realizar la construcción y ejecución de la aplicación. 
+El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es **JavaScript**. Esto apoyado del motor **Node.JS** para realizar la construcción y ejecución de la aplicación. La decisión de utilizar este stack se justificó a partir de la popularidad que tiene en el desarrollo web, lo que lo hace un stack robusto, altamemente probado y con abundantes recursos de documentación y soprte que facilitan el proceso de desarrollo.
 
-### Frameworks/Toolkits: 
-Se utilizará el framework de **Express** para construir el API que conecte con la aplicación y sirva datos de forma consistente. Además, se plantes usar **Morgan** para generar *logs* de las solicitudes recibidas por el API.
+### Frameworks/Toolkits/Dependencies: 
+- Se utilizó el framework de **Express** para construir el API que conecte con la aplicación y sirva datos de forma consistente. 
+- Además, se planteó usar **Morgan** para generar *logs* de las solicitudes recibidas por el API.
+- Para la comunicación con el API de OpenAI para el módulo de generación de respuesta mediante una inteligencia, se usa el módulo de node: **openai**.
+- También, se utilizó **Swagger** para generar la documentación respectiva a cómo consumir los recursos del API, para uso interno del equipo y también para compartirlo con terceros.
 
 ### Tecnología: 
 Se mantendrá el código fuente bajo control de versiones mediante **git**. Además, se utilizará **Docker** para manejar un container donde se alojará la aplicación, con el fin de permitir una mayor portabilidad y facilitar el proceso de hosteo del API en alguna plataforma Cloud o ambiente local. Se utilizará **Node.js** como entorno de ejecución que permite ejecutar código **JavaScript** en un ambiente de servidor. 
 
 ### URL request: 
-Se tomó la decisión de utilizar una subcarpeta /recommendation y un recurso en todos los url para permitir la escalabilidad de la API. 
+Se tomó la decisión de utilizar una subcarpeta `/recommendation` y un recurso en todos los url para permitir la escalabilidad de la API. 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
