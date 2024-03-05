@@ -1,4 +1,4 @@
-## Decisiones de Implementación 
+## Decisiones de implementación 
 
 ### Lenguaje de Programación: 
 El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es **JavaScript**. Esto apoyado del motor **Node.JS** para realizar la construcción y ejecución de la aplicación. La decisión de utilizar este stack se justificó a partir de la popularidad que tiene en el desarrollo web, lo que lo hace un stack robusto, altamemente probado y con abundantes recursos de documentación y soprte que facilitan el proceso de desarrollo.
@@ -17,10 +17,56 @@ Se tomó la decisión de utilizar una subcarpeta `/recommendation` y un recurso 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
-### Estándares de Programación: 
-Se acordó utilizar la convención de **camelCase** para el nombramiento de variables, métodos y funciones. Para el desarrollo del sistema, se insta a utilizar buenas prácticas de programación que vayan acorde a los principios SOLID, así como patrones de diseño y soluciones estandarizadas en la industria que ya hayan sido ampliamente probadas.
+### Estándares de programación: 
+1) Se acordó utilizar la convención de **camelCase** para el nombramiento de variables y funciones. 
+2) Para el nombramiento de variables globales y constantes, se utiliza el modelo **UPPERCASE**.
+3) Siempre colocar espacios alrededor de los operadores `(= + - * /)`, y después de las comas, e.g.:
+```
+let x = y + z;
+const myArray = ["Volvo", "Saab", "Fiat"];
+```
+4) Para declaraciones simples, siempre terminar con punto y coma, e.g.:
+```
+const cars = ["Volvo", "Saab", "Fiat"];
 
-### Layout del Código: 
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+};
+```
+5) Reglas generales para declaraciones complejas (compuestas):
+    - Colocar el corchete de apertura al final de la primera línea.
+    - Usar un espacio antes del corchete de apertura.
+    - Colocar el corchete de cierre en una nueva línea, sin espacios iniciales.
+    - No terminar una declaración compleja con un punto y coma.
+```
+for (let i = 0; i < 5; i++) {
+  x += i;
+}
+```
+6) Reglas generales para declaración de objetos:
+    - Colocar el corchete de apertura en la misma línea que el nombre del objeto.
+    - Usar dos puntos más un espacio entre cada propiedad y su valor.
+    - Usa comillas alrededor de los valores de tipo cadena, no alrededor de los valores numéricos.
+    - No agregar una coma después del último par propiedad-valor.
+    - Colocar el corchete de cierre en una nueva línea, sin espacios iniciales.
+    - Terminar una definición de objeto con un punto y coma.
+```
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+};
+```
+7) Para facilitar la lectura y mantenimiento del código, se recomienda evitar líneas con un número mayor a 80 caracteres.
+8) Para el desarrollo del sistema, se insta a utilizar buenas prácticas de programación que vayan acorde a los principios SOLID, así como patrones de diseño y soluciones estandarizadas en la industria que ya hayan sido ampliamente probadas.
+
+Para facilitar el cumplir con lineamientos de estilo de código, es altamente recomendado utilizar alguna extensión (en caso de utilizar VSCode, como editor de código) que automatice la generación del formato requerido para el código. Una extensión que cumple con estas funciones es [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode).
+
+### Layout del código: 
 Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
 
 * Constants: En este directorio se mantienen archivos .js con valores constantes para la utilización en el resto del código fuente. 
@@ -35,10 +81,12 @@ Se mantendrá todo el código fuente en el directorio “src” ubicado en la ra
 
 * Routers: En este directorio se podrá encontrar la lógica de enrutamiento entre los requests del usuario y el camino correcto para encontrar la respuesta deseada. Esta lógica escogerá el controlador, dependiendo de un parámetro insertado por el usuario, que deberá manejar el request para así retornar una respuesta idónea. 
 
-## OPENAPI
-Puede acceder a la documentaión de OPEN API por medio de este link:
+## OpenAPI
+Puede acceder a la documentaión de OpenAPI por medio de este link:
 http://soa41d-project1.eastus.azurecontainer.io/sw/
 
 ## Decisiones de Infraestructura 
 
 Actualmente, empleamos la infraestructura proporcionada por el servicio de Azure para la gestión de contenedores. La imagen correspondiente ha sido cargada en el Azure Container Registry, desde donde se extrae para implementar el contenedor en el entorno de Azure. Es importante señalar que no utilizamos ningún administrador de proxy u herramienta similar; simplemente ejecutamos el servidor Express dentro del contenedor. 
+
+![image](https://github.com/LuisPeMoraRod/SOA-Project1/assets/56405004/0617c4df-4bfe-4f5f-b00b-7c89ac1f013d)
