@@ -6,7 +6,7 @@ Frameworks/Toolkits: Se utilizará el framework de Express para construir el API
 
 Tecnología: Se mantendrá el código fuente bajo control de versiones mediante git. Además, se utilizarán Docker Containers para localizar la ejecución del API con el fin de permitir la estandarización para todo usuario que desee hostear la app. Se utilizará Node.js como entorno en tiempo de ejecución que permite ejecutar código JavaScript fuera de un navegador web. 
 
-ULR request: Se tomó la decisión de utilizar una subcarpeta y un recurso para permitir la escalabilidad de la API. 
+ULR request: Se tomó la decisión de utilizar una subcarpeta /recommendation y un recurso en todos los url para permitir la escalabilidad de la API. 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
@@ -27,7 +27,9 @@ Layout del Código: Se mantendrá todo el código fuente en el directorio “src
 * Routers: En este directorio se podrá encontrar la lógica de enrutamiento entre los requests del usuario y el camino correcto para encontrar la respuesta deseada. Esta lógica escogerá el controlador, dependiendo de un parámetro insertado por el usuario, que deberá manejar el request para así retornar una respuesta idónea. 
 
 ## OPENAPI
-**INSERTAR LINK A OPENAPI**
+Puede acceder a la documentaión de OPEN API por medio de este link:
+http://soa41d-project1.eastus.azurecontainer.io/sw/
+
 ## Decisiones de Infraestructura 
 
 Actualmente, empleamos la infraestructura proporcionada por el servicio de Azure para la gestión de contenedores. La imagen correspondiente ha sido cargada en el Azure Container Registry, desde donde se extrae para implementar el contenedor en el entorno de Azure. Es importante señalar que no utilizamos ningún administrador de proxy u herramienta similar; simplemente ejecutamos el servidor Express dentro del contenedor. 
