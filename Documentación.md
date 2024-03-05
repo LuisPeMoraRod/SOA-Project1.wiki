@@ -10,7 +10,7 @@ ULR request: Se tomó la decisión de utilizar una subcarpeta /recommendation y 
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
 
-Estándares de Programación: Se acordó utilizar la convención de camelCase para el nombramiento de variables, métodos y funciones. 
+Estándares de Programación: Se acordó utilizar la convención de camelCase para el nombramiento de variables, métodos y funciones. Para el desarrollo del sistema, se insta a utilizar buenas prácticas de programación que vayan acorde a los principios SOLID, así como patrones de diseño y soluciones estandarizadas en la industria que ya hayan sido ampliamente probadas.
 
 Layout del Código: Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
 
