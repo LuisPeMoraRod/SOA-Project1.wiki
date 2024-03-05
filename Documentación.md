@@ -1,18 +1,18 @@
 ## Decisiones de implementación 
 
-### Lenguaje de Programación: 
+### Lenguaje de Programación
 El lenguaje de programación utilizado para el desarrollo del backend para la aplicación de maridaje de comidas es **JavaScript**. Esto apoyado del motor **Node.JS** para realizar la construcción y ejecución de la aplicación. La decisión de utilizar este stack se justificó a partir de la popularidad que tiene en el desarrollo web, lo que lo hace un stack robusto, altamemente probado y con abundantes recursos de documentación y soprte que facilitan el proceso de desarrollo.
 
-### Frameworks/Toolkits/Dependencies: 
+### Frameworks/Toolkits/Dependencies 
 1) Se utilizó el framework de **Express** para construir el API que conecte con la aplicación y sirva datos de forma consistente. 
 2) Además, se planteó usar **Morgan** para generar *logs* de las solicitudes recibidas por el API.
 3) Para la comunicación con el API de OpenAI para el módulo de generación de respuesta mediante una inteligencia, se usa el módulo de node: **openai**.
 4) También, se utilizó **Swagger** para generar la documentación respectiva a cómo consumir los recursos del API, para uso interno del equipo y también para compartirlo con terceros.
 
-### Tecnología: 
+### Tecnología
 Se mantendrá el código fuente bajo control de versiones mediante **git**. Además, se utilizará **Docker** para manejar un container donde se alojará la aplicación, con el fin de permitir una mayor portabilidad y facilitar el proceso de hosteo del API en alguna plataforma Cloud o ambiente local. Se utilizará **Node.js** como entorno de ejecución que permite ejecutar código **JavaScript** en un ambiente de servidor. 
 
-### URL request: 
+### URL request
 Se tomó la decisión de utilizar una subcarpeta `/recommendation` y un recurso en todos los URL para permitir la escalabilidad de la API, ya que en el futuro se plantea la posibilidad de expandir el alcance del servicio, y no solo generar recomendaciones de maridaje, sino también aspectos como recetas de comidas. Esto implicaría tener que utilizar una subcarpeta diferente para estas variantes de recursos.
 
 ![request](https://github.com/LuisPeMoraRod/SOA-Project1/assets/85594834/ef67533e-903a-4ebf-bbe9-46f3a8486563)
@@ -66,7 +66,7 @@ const person = {
 
 Para facilitar el cumplir con lineamientos de estilo de código, es altamente recomendado utilizar alguna extensión (en caso de utilizar VSCode, como editor de código) que automatice la generación del formato requerido para el código. Una extensión que cumple con estas funciones es [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode).
 
-### Layout del código: 
+### Layout del código
 Se mantendrá todo el código fuente en el directorio “src” ubicado en la raíz del repositorio. Dentro de este directorio, se ubicarán 6 directorios hijos: 
 
 * Constants: En este directorio se mantienen archivos .js con valores constantes para la utilización en el resto del código fuente. 
@@ -85,7 +85,7 @@ Se mantendrá todo el código fuente en el directorio “src” ubicado en la ra
 Puede acceder a la documentaión de OpenAPI por medio de este link:
 http://soa41d-project1.eastus.azurecontainer.io/sw/
 
-## Decisiones de Infraestructura 
+## Decisiones de infraestructura 
 
 Actualmente, empleamos la infraestructura proporcionada por el servicio de Azure para la gestión de contenedores. La imagen correspondiente ha sido cargada en el Azure Container Registry, desde donde se extrae para implementar el contenedor en el entorno de Azure. Es importante señalar que no utilizamos ningún administrador de proxy u herramienta similar; simplemente ejecutamos el servidor Express dentro del contenedor. 
 
